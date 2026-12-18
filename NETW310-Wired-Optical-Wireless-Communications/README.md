@@ -83,6 +83,5 @@ Secure and efficient communication systems matter in an interconnected world, an
 
 This is coursework done in university labs and virtual environments, written up as a presentation. It shows what I learned and practised. It is not production work, and the results are specific to the course environment.
 
-Slides 22 and 23 were corrected in December 2026: the free-space path loss values were recalculated from the formula shown on the slides.
 
 Back to the [index of academic projects](../README.md).
